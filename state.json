@@ -79,7 +79,8 @@
       "humphrey6120-bit/phase-align": "v1.0.0",
       "voltperoctave/two-timer-luna": "v1.0.0",
       "andresandiah/logic-importer": "0.2.0",
-      "formdevelopment/signal-map": "v0.1.7"
+      "formdevelopment/signal-map": "v0.1.7",
+      "voltperoctave/a-box-of-useful-implements-luna": "v0.1.0"
     }
   },
   "daily": {
