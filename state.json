@@ -83,11 +83,12 @@
     }
   },
   "daily": {
-    "last_day": "2026-11-27",
+    "last_day": "2026-11-28",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
-      "denisb3142/midi-list-editor"
+      "denisb3142/midi-list-editor",
+      "midfield23/phases"
     ]
   }
 }
