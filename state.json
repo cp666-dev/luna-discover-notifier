@@ -71,7 +71,7 @@
       "voltperoctave/percussive-maintenance-luna": "v1.0.0",
       "alexd0001/song-batch-downloads": "v0.6.4",
       "voltperoctave/convertible-luna": "v0.5.0-beta",
-      "denisb3142/midi-list-editor": "v1.0.0",
+      "denisb3142/midi-list-editor": "v1.0.1",
       "voltperoctave/breakchopper-luna": "v0.2.0-beta",
       "mjmakki13-cloud/uf8-trim-and-phase": "v0.5.2",
       "humphrey6120-bit/gainstaging": "v1.0.1",
@@ -80,7 +80,8 @@
       "voltperoctave/two-timer-luna": "v1.0.0",
       "andresandiah/logic-importer": "0.2.0",
       "formdevelopment/signal-map": "v0.1.7",
-      "voltperoctave/a-box-of-useful-implements-luna": "v0.1.0"
+      "voltperoctave/a-box-of-useful-implements-luna": "v0.1.0",
+      "rmcgaughey-prog/cliptrace": "v0.1.3"
     }
   },
   "daily": {
