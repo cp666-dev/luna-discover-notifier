@@ -87,7 +87,8 @@
       "tarynov-web/luna-selection-inspector": "v1.0.0",
       "julianprindle/vinyl-stop": "v1.0.0",
       "midfield23/margin": "v0.1.0",
-      "midfield23/feeds": "v0.1.0"
+      "midfield23/feeds": "v0.1.0",
+      "tarynov-web/media-browser": "v1.0.3"
     }
   },
   "daily": {
