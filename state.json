@@ -96,14 +96,15 @@
     }
   },
   "daily": {
-    "last_day": "2026-11-30",
+    "last_day": "2026-12-01",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
       "denisb3142/midi-list-editor",
       "midfield23/phases",
       "dawnchorus-audio/ai-voice-sound-unit",
-      "ryasixx/luna-ai-bridge"
+      "ryasixx/luna-ai-bridge",
+      "fedetrillo/stems-versions"
     ]
   }
 }
