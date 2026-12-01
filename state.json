@@ -92,7 +92,8 @@
       "blacksonix/ghost-midi-editor-v1.0-release": "v1.0.0",
       "fedetrillo/break-shuffle": "V0.3.0",
       "indalorider/lyrics": "v0.4.4",
-      "fedetrillo/double-take": "V0.1.0"
+      "fedetrillo/double-take": "V0.1.0",
+      "jschwartz-ua/bar-beat-counter": "v0.1.1"
     }
   },
   "daily": {
