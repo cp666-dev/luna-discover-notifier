@@ -89,7 +89,8 @@
       "midfield23/margin": "v0.1.0",
       "midfield23/feeds": "v0.1.0",
       "tarynov-web/media-browser": "v1.0.3",
-      "blacksonix/ghost-midi-editor-v1.0-release": "v1.0.0"
+      "blacksonix/ghost-midi-editor-v1.0-release": "v1.0.0",
+      "fedetrillo/break-shuffle": "V0.3.0"
     }
   },
   "daily": {
