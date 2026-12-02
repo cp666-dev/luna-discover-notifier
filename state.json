@@ -100,7 +100,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-01",
+    "last_day": "2026-12-02",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -108,7 +108,8 @@
       "midfield23/phases",
       "dawnchorus-audio/ai-voice-sound-unit",
       "ryasixx/luna-ai-bridge",
-      "fedetrillo/stems-versions"
+      "fedetrillo/stems-versions",
+      "fedetrillo/modulators"
     ]
   }
 }
