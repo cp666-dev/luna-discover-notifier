@@ -100,7 +100,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-02",
+    "last_day": "2026-12-03",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -109,7 +109,8 @@
       "dawnchorus-audio/ai-voice-sound-unit",
       "ryasixx/luna-ai-bridge",
       "fedetrillo/stems-versions",
-      "fedetrillo/modulators"
+      "fedetrillo/modulators",
+      "tait-adam/floating-markers"
     ]
   }
 }
