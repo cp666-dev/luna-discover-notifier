@@ -101,7 +101,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-03",
+    "last_day": "2026-12-04",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -111,7 +111,8 @@
       "ryasixx/luna-ai-bridge",
       "fedetrillo/stems-versions",
       "fedetrillo/modulators",
-      "tait-adam/floating-markers"
+      "tait-adam/floating-markers",
+      "fourdogslong/luna-file-browser-add-on"
     ]
   }
 }
