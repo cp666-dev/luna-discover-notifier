@@ -98,7 +98,8 @@
       "cp666-dev/universe-wrapped": "v1.0.0",
       "ntworm/phaseslip-luna": "v0.1.0",
       "fourdogslong/luna-advanced-automation-add-on": "v0.1.0",
-      "voltperoctave/codependent-luna": "v0.1.0"
+      "voltperoctave/codependent-luna": "v0.1.0",
+      "neiliussattinius/pedal-presets": "v0.1.15"
     }
   },
   "daily": {
