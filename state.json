@@ -108,7 +108,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-06",
+    "last_day": "2026-12-07",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -121,7 +121,8 @@
       "tait-adam/floating-markers",
       "fourdogslong/luna-file-browser-add-on",
       "fedetrillo/compact-mixer",
-      "frankiepcastle/music-video-maker-luna"
+      "frankiepcastle/music-video-maker-luna",
+      "alexd0001/song-batch-downloads"
     ]
   }
 }
