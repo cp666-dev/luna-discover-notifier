@@ -103,7 +103,8 @@
       "rmcgaughey-prog/drumconform-luna": "v0.6.0",
       "frankiepcastle/music-video-maker-luna": "v0.2.28",
       "fourdogslong/advanced-solo": "v0.6.22",
-      "frednebel/multitrack-creator": "v1.0.0"
+      "frednebel/multitrack-creator": "v1.0.0",
+      "fedetrillo/midi-gear": "V0.9.1"
     }
   },
   "daily": {
