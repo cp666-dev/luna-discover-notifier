@@ -110,7 +110,8 @@
       "midfield23/underline": "v0.1.0",
       "billycrabbe/auricle-audio-aligner": "v1.0.2",
       "voltperoctave/clicky-clippy-luna": "v0.1.0",
-      "ahlstromaudio/session-prep": "v0.7.0"
+      "ahlstromaudio/session-prep": "v0.7.0",
+      "billycrabbe/auricle-output-analyser": "v1.0.0"
     }
   },
   "daily": {
