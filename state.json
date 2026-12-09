@@ -111,7 +111,11 @@
       "billycrabbe/auricle-audio-aligner": "v1.0.2",
       "voltperoctave/clicky-clippy-luna": "v0.1.0",
       "ahlstromaudio/session-prep": "v0.7.0",
-      "billycrabbe/auricle-output-analyser": "v1.0.0"
+      "billycrabbe/auricle-output-analyser": "v1.0.0",
+      "9b4k6y4ht8-sketch/gainkiller-releases": "v1.0.0",
+      "denisb3142/undo-history-browser": "v1.0.0",
+      "frednebel/fractal-preset-recall-fm3-fm9": "v1.1.2",
+      "frednebel/preset-changer-for-kemper": "v1.4.0"
     }
   },
   "daily": {
