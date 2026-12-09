@@ -99,7 +99,7 @@
       "ntworm/phaseslip-luna": "v0.1.0",
       "fourdogslong/luna-advanced-automation-add-on": "v0.1.0",
       "voltperoctave/codependent-luna": "v0.2.0",
-      "neiliussattinius/pedal-presets": "v0.1.19",
+      "neiliussattinius/pedal-presets": "v0.1.21",
       "rmcgaughey-prog/drumconform-luna": "v0.6.0",
       "frankiepcastle/music-video-maker-luna": "v0.2.28",
       "fourdogslong/advanced-solo": "v0.6.22",
@@ -112,10 +112,11 @@
       "voltperoctave/clicky-clippy-luna": "v0.1.0",
       "ahlstromaudio/session-prep": "v0.7.0",
       "billycrabbe/auricle-output-analyser": "v1.0.0",
-      "9b4k6y4ht8-sketch/gainkiller-releases": "v1.0.0",
+      "9b4k6y4ht8-sketch/gainkiller-releases": "v1.0.1",
       "denisb3142/undo-history-browser": "v1.0.0",
       "frednebel/fractal-preset-recall-fm3-fm9": "v1.1.2",
-      "frednebel/preset-changer-for-kemper": "v1.4.0"
+      "frednebel/preset-changer-for-kemper": "v1.4.0",
+      "shawnist/session-control": "v0.1.259"
     }
   },
   "daily": {
