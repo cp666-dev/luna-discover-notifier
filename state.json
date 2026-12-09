@@ -115,7 +115,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-08",
+    "last_day": "2026-12-09",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -130,7 +130,8 @@
       "fedetrillo/compact-mixer",
       "frankiepcastle/music-video-maker-luna",
       "alexd0001/song-batch-downloads",
-      "fwilson-glitch/my-add-on"
+      "fwilson-glitch/my-add-on",
+      "neiliussattinius/pedal-presets"
     ]
   }
 }
