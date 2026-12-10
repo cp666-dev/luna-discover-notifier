@@ -122,7 +122,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-09",
+    "last_day": "2026-12-10",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -138,7 +138,8 @@
       "frankiepcastle/music-video-maker-luna",
       "alexd0001/song-batch-downloads",
       "fwilson-glitch/my-add-on",
-      "neiliussattinius/pedal-presets"
+      "neiliussattinius/pedal-presets",
+      "rmcgaughey-prog/subdivision-click"
     ]
   }
 }
