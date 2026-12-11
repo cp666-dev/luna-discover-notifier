@@ -122,7 +122,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-10",
+    "last_day": "2026-12-11",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -139,7 +139,8 @@
       "alexd0001/song-batch-downloads",
       "fwilson-glitch/my-add-on",
       "neiliussattinius/pedal-presets",
-      "rmcgaughey-prog/subdivision-click"
+      "rmcgaughey-prog/subdivision-click",
+      "audioplanet/luna-import-export"
     ]
   }
 }
