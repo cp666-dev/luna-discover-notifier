@@ -121,7 +121,8 @@
       "dynamicsoundworks/fader-plus": "v1.0.1",
       "dzuiderweg/rhythm-lab": "v0.70.73",
       "dynamicsoundworks/color-plus": "v1.2.7",
-      "cp666-dev/golden-ears": "v0.1.4"
+      "cp666-dev/golden-ears": "v0.1.4",
+      "ramsphone-blip/color-vca": "v0.2.3"
     }
   },
   "daily": {
