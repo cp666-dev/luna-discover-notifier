@@ -124,7 +124,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-11",
+    "last_day": "2026-12-12",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -142,7 +142,8 @@
       "fwilson-glitch/my-add-on",
       "neiliussattinius/pedal-presets",
       "rmcgaughey-prog/subdivision-click",
-      "audioplanet/luna-import-export"
+      "audioplanet/luna-import-export",
+      "fedetrillo/midi-creator"
     ]
   }
 }
