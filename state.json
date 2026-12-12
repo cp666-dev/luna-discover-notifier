@@ -119,7 +119,8 @@
       "rmcgaughey-prog/subdivision-click": "v0.6.3",
       "rmcgaughey-prog/user-prefs": "v0.1.10",
       "dynamicsoundworks/fader-plus": "v0.3.7",
-      "dzuiderweg/rhythm-lab": "v0.70.69-listing.2"
+      "dzuiderweg/rhythm-lab": "v0.70.69-listing.4",
+      "dynamicsoundworks/color-plus": "v1.2.0"
     }
   },
   "daily": {
