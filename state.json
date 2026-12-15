@@ -129,7 +129,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-14",
+    "last_day": "2026-12-15",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -150,7 +150,8 @@
       "audioplanet/luna-import-export",
       "fedetrillo/midi-creator",
       "elderberry/luna-track-notes",
-      "cp666-dev/golden-ears"
+      "cp666-dev/golden-ears",
+      "mjmakki13-cloud/uf8-trim-and-phase"
     ]
   }
 }
