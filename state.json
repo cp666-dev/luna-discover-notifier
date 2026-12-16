@@ -130,7 +130,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-15",
+    "last_day": "2026-12-16",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -152,7 +152,8 @@
       "fedetrillo/midi-creator",
       "elderberry/luna-track-notes",
       "cp666-dev/golden-ears",
-      "mjmakki13-cloud/uf8-trim-and-phase"
+      "mjmakki13-cloud/uf8-trim-and-phase",
+      "cp666-dev/universe-wrapped"
     ]
   }
 }
