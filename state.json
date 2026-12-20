@@ -133,7 +133,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-19",
+    "last_day": "2026-12-20",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -159,7 +159,8 @@
       "cp666-dev/universe-wrapped",
       "jacobsilver2/track-view",
       "audioplanet/luna-default-inserts",
-      "humphrey6120-bit/recording-level"
+      "humphrey6120-bit/recording-level",
+      "fedetrillo/arranger"
     ]
   }
 }
