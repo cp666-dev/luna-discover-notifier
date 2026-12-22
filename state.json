@@ -131,7 +131,8 @@
       "ahlstromaudio/reverse-swell": "v0.5.0",
       "denisb3142/dual-window-sync": "v1.0.0",
       "cp666-dev/luna-scout": "v1.1.0",
-      "fabriziotq/text-to-midi": "v0.2.1"
+      "fabriziotq/text-to-midi": "v0.2.1",
+      "grobbie/yazata-meter": "v1.0.0"
     }
   },
   "daily": {
