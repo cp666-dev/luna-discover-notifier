@@ -138,7 +138,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-22",
+    "last_day": "2026-12-23",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -167,7 +167,8 @@
       "humphrey6120-bit/recording-level",
       "fedetrillo/arranger",
       "audioplanet/luna-song-bounce",
-      "uaudio-labs/midi-notation"
+      "uaudio-labs/midi-notation",
+      "tarynov-web/media-browser"
     ]
   }
 }
