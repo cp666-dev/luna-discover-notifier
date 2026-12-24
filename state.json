@@ -95,7 +95,7 @@
       "jschwartz-ua/bar-beat-counter": "v0.1.1",
       "maxfieldhulkersai/stable-audio-luna": "v0.2.0",
       "cp666-dev/universe-wrapped": "v1.0.0",
-      "ntworm/phaseslip-luna": "v1.0.4",
+      "ntworm/phaseslip-luna": "v1.0.5",
       "fourdogslong/luna-advanced-automation-add-on": "v0.1.1",
       "voltperoctave/codependent-luna": "v0.2.0",
       "neiliussattinius/pedal-presets": "v0.1.21",
@@ -138,7 +138,9 @@
       "billycrabbe/auricle-session-manager": "v0.2.0",
       "juantunixtnx-stack/pro-tools-importer-luna": "v1.0.0",
       "robbjolley/british-console-mixer": "v0.12.1",
-      "dazaix88/luna_add_on_release_files": "v1.0.1"
+      "dazaix88/luna_add_on_release_files": "v1.0.1",
+      "cenrec1977-jpg/cenrecprod": "v0.2.0",
+      "ntworm/rc-surface-for-luna": "v1.0.2"
     }
   },
   "daily": {
