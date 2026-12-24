@@ -142,7 +142,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-23",
+    "last_day": "2026-12-24",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -172,7 +172,8 @@
       "fedetrillo/arranger",
       "audioplanet/luna-song-bounce",
       "uaudio-labs/midi-notation",
-      "tarynov-web/media-browser"
+      "tarynov-web/media-browser",
+      "billycrabbe/auricle-audio-aligner"
     ]
   }
 }
