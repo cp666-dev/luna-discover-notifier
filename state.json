@@ -137,7 +137,8 @@
       "rmcgaughey-prog/luna-remote-control": "v1.6.0",
       "billycrabbe/auricle-session-manager": "v0.2.0",
       "juantunixtnx-stack/pro-tools-importer-luna": "v1.0.0",
-      "robbjolley/british-console-mixer": "v0.12.1"
+      "robbjolley/british-console-mixer": "v0.12.1",
+      "dazaix88/luna_add_on_release_files": "v1.0.1"
     }
   },
   "daily": {
