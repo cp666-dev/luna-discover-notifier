@@ -144,7 +144,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-24",
+    "last_day": "2026-12-25",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -175,7 +175,8 @@
       "audioplanet/luna-song-bounce",
       "uaudio-labs/midi-notation",
       "tarynov-web/media-browser",
-      "billycrabbe/auricle-audio-aligner"
+      "billycrabbe/auricle-audio-aligner",
+      "rmcgaughey-prog/bar-beat"
     ]
   }
 }
