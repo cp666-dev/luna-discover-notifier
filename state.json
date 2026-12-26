@@ -138,7 +138,7 @@
       "billycrabbe/auricle-session-manager": "v0.2.0",
       "juantunixtnx-stack/pro-tools-importer-luna": "v1.0.0",
       "robbjolley/british-console-mixer": "v0.12.1",
-      "dazaix88/luna_add_on_release_files": "v1.1.2",
+      "dazaix88/luna_add_on_release_files": "v1.1.3",
       "cenrec1977-jpg/cenrecprod": "retrigger-lite-v0.1.3",
       "ntworm/rc-surface-for-luna": "v1.0.3-listing",
       "nestormusic-audio/plugin-browser": "v1.0.0",
@@ -146,7 +146,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-25",
+    "last_day": "2026-12-26",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -178,7 +178,8 @@
       "uaudio-labs/midi-notation",
       "tarynov-web/media-browser",
       "billycrabbe/auricle-audio-aligner",
-      "rmcgaughey-prog/bar-beat"
+      "rmcgaughey-prog/bar-beat",
+      "fedetrillo/toolbox"
     ]
   }
 }
