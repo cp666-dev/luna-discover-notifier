@@ -142,7 +142,10 @@
       "cenrec1977-jpg/cenrecprod": "retrigger-lite-v0.1.3",
       "ntworm/rc-surface-for-luna": "v1.0.3-listing",
       "nestormusic-audio/plugin-browser": "v1.0.0",
-      "ntworm/rc-surface-free-for-luna": "v1.0.0"
+      "ntworm/rc-surface-free-for-luna": "v1.0.0",
+      "gacevedo/pluginfinder-luna": "v0.1.0",
+      "lowlandswave/mix-project-organizer": "v4.0.0",
+      "voltperoctave/rhythm-atlas-luna": "v0.6.2"
     }
   },
   "daily": {
