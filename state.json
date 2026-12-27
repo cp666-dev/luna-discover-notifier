@@ -143,9 +143,11 @@
       "ntworm/rc-surface-for-luna": "v1.0.3-listing",
       "nestormusic-audio/plugin-browser": "v1.0.0",
       "ntworm/rc-surface-free-for-luna": "v1.0.0",
-      "gacevedo/pluginfinder-luna": "v0.1.0",
+      "gacevedo/pluginfinder-luna": "v0.3.0",
       "lowlandswave/mix-project-organizer": "v4.3.1",
-      "voltperoctave/rhythm-atlas-luna": "v0.6.2"
+      "voltperoctave/rhythm-atlas-luna": "v0.6.2",
+      "lowlandswave/mix-gain-assistant": "v2.8.0",
+      "lowlandswave/send-mixer": "v1.4.1"
     }
   },
   "daily": {
