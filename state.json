@@ -144,12 +144,12 @@
       "nestormusic-audio/plugin-browser": "v1.0.0",
       "ntworm/rc-surface-free-for-luna": "v1.0.0",
       "gacevedo/pluginfinder-luna": "v0.1.0",
-      "lowlandswave/mix-project-organizer": "v4.0.0",
+      "lowlandswave/mix-project-organizer": "v4.1.0",
       "voltperoctave/rhythm-atlas-luna": "v0.6.2"
     }
   },
   "daily": {
-    "last_day": "2026-12-26",
+    "last_day": "2026-12-27",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -182,7 +182,8 @@
       "tarynov-web/media-browser",
       "billycrabbe/auricle-audio-aligner",
       "rmcgaughey-prog/bar-beat",
-      "fedetrillo/toolbox"
+      "fedetrillo/toolbox",
+      "fedetrillo/midi-capture"
     ]
   }
 }
