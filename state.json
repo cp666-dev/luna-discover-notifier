@@ -151,7 +151,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-27",
+    "last_day": "2026-12-28",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -185,7 +185,8 @@
       "billycrabbe/auricle-audio-aligner",
       "rmcgaughey-prog/bar-beat",
       "fedetrillo/toolbox",
-      "fedetrillo/midi-capture"
+      "fedetrillo/midi-capture",
+      "robbjolley/british-console-mixer"
     ]
   }
 }
