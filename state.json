@@ -151,7 +151,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-28",
+    "last_day": "2026-12-29",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -186,7 +186,8 @@
       "rmcgaughey-prog/bar-beat",
       "fedetrillo/toolbox",
       "fedetrillo/midi-capture",
-      "robbjolley/british-console-mixer"
+      "robbjolley/british-console-mixer",
+      "uaudio-labs/video-window"
     ]
   }
 }
