@@ -152,7 +152,8 @@
       "gacevedo/drumreplacer-luna": "v0.1.0",
       "jaroplichta/fader-bridge": "v1.1.3",
       "lilrendy/homiehoodanalogremote": "v0.1.7",
-      "ingos1/batch-rename-clips": "v0.1.0"
+      "ingos1/batch-rename-clips": "v0.1.0",
+      "fourdogslong/luna-mcu-control-add-on": "v0.2.362"
     }
   },
   "daily": {
