@@ -158,7 +158,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-29",
+    "last_day": "2026-12-30",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -194,7 +194,8 @@
       "fedetrillo/toolbox",
       "fedetrillo/midi-capture",
       "robbjolley/british-console-mixer",
-      "uaudio-labs/video-window"
+      "uaudio-labs/video-window",
+      "midfield23/underline"
     ]
   }
 }
