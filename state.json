@@ -160,7 +160,7 @@
     }
   },
   "daily": {
-    "last_day": "2026-12-31",
+    "last_day": "2027-01-01",
     "featured": [
       "uaudio-labs/markers",
       "vvozmitsel-uaudio/sound-browser",
@@ -198,7 +198,8 @@
       "robbjolley/british-console-mixer",
       "uaudio-labs/video-window",
       "midfield23/underline",
-      "midfield23/preset-finder"
+      "midfield23/preset-finder",
+      "jaroplichta/fader-bridge"
     ]
   }
 }
